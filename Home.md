@@ -1,4 +1,4 @@
-Welcome to the graphelier wiki!
+Welcome to the **_graphelier_** wiki!
 
 #### TFBAG - Capstone Team Members
 |Student ID|Member Name| Github ID |
