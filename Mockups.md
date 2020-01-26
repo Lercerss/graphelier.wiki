@@ -14,3 +14,6 @@ All mockups created for the front-end application components, in chronological o
 
 ## Top-of-book graph
 ![ToB-graph](https://user-images.githubusercontent.com/25068506/69189263-0e7f3a00-0aec-11ea-9dc3-4ddeb4d174a3.png)
+
+## Order information panel
+![Order details](https://user-images.githubusercontent.com/26652806/72558946-b48fbc00-3871-11ea-8709-1503662c2af5.png)
