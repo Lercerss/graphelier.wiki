@@ -14,13 +14,19 @@ While displaying the order book at a specific point in time, highlight the order
 Display multiple instruments at the same time, potentially displaying both order books next to one another. While the prices would not match, we could align the price-levels based on their distance from the top of book.
 
 ### Graph overlays
-Additional plots on the graph such as "book pressure", "imbalance", moving average, etc. More examples of useful overlays as well as their calculation will come from our stakeholder.
+Additional plots on the graph such as "book pressure", "imbalance", moving average, etc. More examples of useful overlays as well as their calculation will come from our stakeholder. Such overlays could also be supported by providing a scripting interface as detailed in [#162](https://github.com/Lercerss/graphelier/issues/162), with possible example implementations provided.
 
 ### Average book shape
 Display average book shape as an overlay below the orders. More details to come from our stakeholder.
 
 ### Crossed-book (Auctions)
 Support auctions, during which the bids and asks intersect, auctions occur at set times during the day based on the exchange. Unfortunately, our current data source does not allow us to support this.
+
+### Events/Timestamps of interest
+For investigation purposes, we could allow importing a set of timestamps of interests (events) with labels. These events would appear on the graph and allow the user to jump to that timestamp to investigate the state of the order book as well as messages around that time.
+
+### Graph Zooming
+We should allow users to change the time interval displayed on the graph by zooming in to more fine-grained intervals, up to nanoseconds. The number of points being displayed on the graph should remain constant as the interval changes.
 
 # Improvements:
 ### Tools to navigate
@@ -31,6 +37,7 @@ Few examples:
   - to next change in top of book (best bid or best ask)
   - to next message with a given message type
   - to next message affecting a labelled order (see above)
+  - to next labelled timestamp (see above)
 - Search:
   - For an order id
   - For a given trade size (?)
