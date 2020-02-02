@@ -2,25 +2,25 @@ Based on user feedback from senior quantitative researchers at Squarepoint, we s
 
 # Features:
 ### Auto-play messages on the order book
-Playback the changes to the order book as if they were happening in realtime, or at a variable speed.
+Playback the changes to the order book as if they were happening in realtime, or at a variable speed. This could resemble a "movie" mode where the user does not need to interact and messages are applied to the book at a set speed. This speed could be a number of messages per second or a percentage of real time, i.e. 50% would apply the messages contained in a 0.5s interval every second.
 
 ### Tagging/labeling orders
-Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors.
+Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors. This could be done at the app level, where the user imports a list of order ids along with a tag name and color from the browser. It could alternatively be done at the service level, where an additional data set is pre-loaded into the database and joined at request time.
 
 ### Highlight order affected by the next upcoming message
-While displaying the order book at a specific point in time, highlight the order that is going to be affected by the next message in time. We could do the same thing for the last message applied with a different highlight.
+While displaying the order book at a specific point in time, highlight the order that is going to be affected by the next message in time. We could do the same thing for the last message applied with a different highlight. The highlight could a different background, a border, a different font, or a combination of these stylings.
 
 ### Multiple instruments
-Display multiple instruments at the same time. Potentially displaying both order books next to one another.
+Display multiple instruments at the same time, potentially displaying both order books next to one another. While the prices would not match, we could align the price-levels based on their distance from the top of book.
 
-### Graph Overlays
-Additional plots on the graph such as "book pressure", "imbalance", moving average, etc.
+### Graph overlays
+Additional plots on the graph such as "book pressure", "imbalance", moving average, etc. More examples of useful overlays as well as their calculation will come from our stakeholder.
 
 ### Average book shape
-Display average book shape as an overlay below the orders.
+Display average book shape as an overlay below the orders. More details to come from our stakeholder.
 
 ### Crossed-book (Auctions)
-Support auctions, during which the bids and asks intersect. Unfortunately, our current data source does not allow us to support this.
+Support auctions, during which the bids and asks intersect, auctions occur at set times during the day based on the exchange. Unfortunately, our current data source does not allow us to support this.
 
 # Improvements:
 ### Tools to navigate
@@ -36,4 +36,5 @@ Few examples:
   - For a given trade size (?)
 
 ### Layout changes
-The message list takes up a lot of space inefficiently. We could move to the right of the order book component and resize the rest of the layout accordingly to make better use of vertical space.
+The message list takes up a lot of space inefficiently. We could move it to the right of the order book component and resize the rest of the layout accordingly to make better use of vertical space.
+We should keep this in mind  when designing our upcoming features to make sure we preserve usability of the app.
