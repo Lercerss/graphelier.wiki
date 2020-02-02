@@ -28,6 +28,9 @@ For investigation purposes, we could allow importing a set of timestamps of inte
 ### Graph Zooming
 We should allow users to change the time interval displayed on the graph by zooming in to more fine-grained intervals, up to nanoseconds. The number of points being displayed on the graph should remain constant as the interval changes.
 
+### Order Details
+Allow users to select an order and see further details about it, such as the time it was last modified, time it was created and the list of messages that affect it.
+
 # Improvements:
 ### Tools to navigate
 Few examples:
