@@ -7,9 +7,6 @@ Playback the changes to the order book as if they were happening in realtime, or
 ### Tagging/labeling orders
 Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors. This could be done at the app level, where the user imports a list of order ids along with a tag name and color from the browser. It could alternatively be done at the service level, where an additional data set is pre-loaded into the database and joined at request time.
 
-### Highlight order affected by the next upcoming message
-While displaying the order book at a specific point in time, highlight the order that is going to be affected by the next message in time. We could do the same thing for the last message applied with a different highlight. The highlight could a different background, a border, a different font, or a combination of these stylings.
-
 ### Multiple instruments
 Display multiple instruments at the same time, potentially displaying both order books next to one another. While the prices would not match, we could align the price-levels based on their distance from the top of book.
 
@@ -24,9 +21,6 @@ Support auctions, during which the bids and asks intersect, auctions occur at se
 
 ### Events/Timestamps of interest
 For investigation purposes, we could allow importing a set of timestamps of interests (events) with labels. These events would appear on the graph and allow the user to jump to that timestamp to investigate the state of the order book as well as messages around that time.
-
-### Graph Zooming
-We should allow users to change the time interval displayed on the graph by zooming in to more fine-grained intervals, up to nanoseconds. The number of points being displayed on the graph should remain constant as the interval changes.
 
 ### Order Details
 Allow users to select an order and see further details about it, such as the time it was last modified, time it was created and the list of messages that affect it.
@@ -48,3 +42,9 @@ Few examples:
 ### Layout changes
 The message list takes up a lot of space inefficiently. We could move it to the right of the order book component and resize the rest of the layout accordingly to make better use of vertical space.
 We should keep this in mind  when designing our upcoming features to make sure we preserve usability of the app.
+
+### Highlight order affected by the next upcoming message
+While displaying the order book at a specific point in time, highlight the order that is going to be affected by the next message in time. We could do the same thing for the last message applied with a different highlight. The highlight could a different background, a border, a different font, or a combination of these stylings.
+
+### Graph Zooming
+We should allow users to change the time interval displayed on the graph by zooming in to more fine-grained intervals, up to nanoseconds. The number of points being displayed on the graph should remain constant as the interval changes.
