@@ -4,6 +4,9 @@ Based on user feedback from senior quantitative researchers at Squarepoint, we s
 ### Auto-play messages on the order book
 Playback the changes to the order book as if they were happening in realtime, or at a variable speed. This could resemble a "movie" mode where the user does not need to interact and messages are applied to the book at a set speed. This speed could be a number of messages per second or a percentage of real time, i.e. 50% would apply the messages contained in a 0.5s interval every second.
 
+### Simulate submitting an order to the book
+Add an order of a given size to a price level on the book and simulate its lifecycle. Interesting observations would include time to first execute, time to full execution or which messages would execute against this order.
+
 ### Tagging/labeling orders
 Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors. This could be done at the app level, where the user imports a list of order ids along with a tag name and color from the browser. It could alternatively be done at the service level, where an additional data set is pre-loaded into the database and joined at request time.
 
