@@ -5,7 +5,7 @@ Based on user feedback from senior quantitative researchers at Squarepoint, we s
 Playback the changes to the order book as if they were happening in realtime, or at a variable speed. This could resemble a "movie" mode where the user does not need to interact and messages are applied to the book at a set speed. This speed could be a number of messages per second or a percentage of real time, i.e. 50% would apply the messages contained in a 0.5s interval every second.
 
 ### Simulate submitting an order to the book
-Add an order of a given size to a price level on the book and simulate its lifecycle. Interesting observations would include time to first execute, time to full execution or which messages would execute against this order.
+Add an order of a given size to a price level on the book and simulate its lifecycle. Interesting observations would include time to first execute, time to full execution or which messages would execute against this order. This could be done in the same form as the Order Details feature detailed below, or by adding an order to the book as part of the user's session data which could then be modified by moving forwards/backwards in time with the existing controls.
 
 ### Order Details
 Allow users to select an order and see further details about it, such as the time it was last modified, time it was created and the list of messages that affect it.
