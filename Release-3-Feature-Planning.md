@@ -7,6 +7,9 @@ Playback the changes to the order book as if they were happening in realtime, or
 ### Simulate submitting an order to the book
 Add an order of a given size to a price level on the book and simulate its lifecycle. Interesting observations would include time to first execute, time to full execution or which messages would execute against this order.
 
+### Order Details
+Allow users to select an order and see further details about it, such as the time it was last modified, time it was created and the list of messages that affect it.
+
 ### Tagging/labeling orders
 Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors. This could be done at the app level, where the user imports a list of order ids along with a tag name and color from the browser. It could alternatively be done at the service level, where an additional data set is pre-loaded into the database and joined at request time.
 
@@ -24,9 +27,6 @@ Support auctions, during which the bids and asks intersect, auctions occur at se
 
 ### Events/Timestamps of interest
 For investigation purposes, we could allow importing a set of timestamps of interests (events) with labels. These events would appear on the graph and allow the user to jump to that timestamp to investigate the state of the order book as well as messages around that time.
-
-### Order Details
-Allow users to select an order and see further details about it, such as the time it was last modified, time it was created and the list of messages that affect it.
 
 # Improvements:
 ### Tools to navigate
