@@ -17,3 +17,13 @@ All mockups created for the front-end application components, in chronological o
 
 ## Order information panel
 ![Order details](https://user-images.githubusercontent.com/26652806/72558946-b48fbc00-3871-11ea-8709-1503662c2af5.png)
+
+## OrderBook Playback
+![01](https://user-images.githubusercontent.com/15928554/74113151-7b94ef80-4b70-11ea-820f-c17e8a65e5cd.png)
+![02](https://user-images.githubusercontent.com/15928554/74113152-7c2d8600-4b70-11ea-9fde-3b1366c55b22.png)
+![03](https://user-images.githubusercontent.com/15928554/74113153-7c2d8600-4b70-11ea-9a11-4f66386ec4da.png)
+![04](https://user-images.githubusercontent.com/15928554/74113154-7cc61c80-4b70-11ea-98e6-7f70fc00330e.png)
+![05](https://user-images.githubusercontent.com/15928554/74113155-7cc61c80-4b70-11ea-91cd-bdeda24f07a1.png)
+![06](https://user-images.githubusercontent.com/15928554/74113156-7d5eb300-4b70-11ea-8b81-a736f7ba3721.png)
+![07](https://user-images.githubusercontent.com/15928554/74113545-e810ee00-4b72-11ea-9921-aa2c2a655705.png)
+![08](https://user-images.githubusercontent.com/15928554/74113448-2659dd80-4b72-11ea-9f5a-82dc52c916e4.png)
