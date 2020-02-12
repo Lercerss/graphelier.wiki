@@ -16,18 +16,6 @@ For investigation purposes, we could allow importing a set of timestamps of inte
 ### Tagging/labeling orders
 Display tags/labels on some orders. The specific example brought up was tagging orders belonging to Squarepoint, with colors. This could be done at the app level, where the user imports a list of order ids along with a tag name and color from the browser. It could alternatively be done at the service level, where an additional data set is pre-loaded into the database and joined at request time.
 
-### Multiple instruments
-Display multiple instruments at the same time, potentially displaying both order books next to one another. While the prices would not match, we could align the price-levels based on their distance from the top of book.
-
-### Graph overlays
-Additional plots on the graph such as "book pressure", "imbalance", moving average, etc. More examples of useful overlays as well as their calculation will come from our stakeholder. Such overlays could also be supported by providing a scripting interface as detailed in [#162](https://github.com/Lercerss/graphelier/issues/162), with possible example implementations provided.
-
-### Average book shape
-Display average book shape as an overlay below the orders. More details to come from our stakeholder.
-
-### Crossed-book (Auctions)
-Support auctions, during which the bids and asks intersect, auctions occur at set times during the day based on the exchange. Unfortunately, our current data source does not allow us to support this.
-
 # Improvements:
 ### Tools to navigate
 Few examples:
@@ -51,3 +39,18 @@ While displaying the order book at a specific point in time, highlight the order
 
 ### Graph Zooming
 We should allow users to change the time interval displayed on the graph by zooming in to more fine-grained intervals, up to nanoseconds. The number of points being displayed on the graph should remain constant as the interval changes.
+
+# Not Planned
+There are also other features suggested by our stakeholder and users which we currently do not plan on implementing.
+
+### Multiple instruments
+Display multiple instruments at the same time, potentially displaying both order books next to one another. While the prices would not match, we could align the price-levels based on their distance from the top of book.
+
+### Graph overlays
+Additional plots on the graph such as "book pressure", "imbalance", moving average, etc. More examples of useful overlays as well as their calculation will come from our stakeholder. Such overlays could also be supported by providing a scripting interface as detailed in [#162](https://github.com/Lercerss/graphelier/issues/162), with possible example implementations provided.
+
+### Average book shape
+Display average book shape as an overlay below the orders. More details to come from our stakeholder.
+
+### Crossed-book (Auctions)
+Support auctions, during which the bids and asks intersect, auctions occur at set times during the day based on the exchange. Unfortunately, our current data source does not allow us to support this.
