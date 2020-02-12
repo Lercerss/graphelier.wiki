@@ -27,3 +27,13 @@ All mockups created for the front-end application components, in chronological o
 ![06](https://user-images.githubusercontent.com/15928554/74113156-7d5eb300-4b70-11ea-8b81-a736f7ba3721.png)
 ![07](https://user-images.githubusercontent.com/15928554/74113545-e810ee00-4b72-11ea-9921-aa2c2a655705.png)
 ![08](https://user-images.githubusercontent.com/15928554/74113448-2659dd80-4b72-11ea-9f5a-82dc52c916e4.png)
+
+## Playback animations
+New Order:
+![NEW_ORDER](https://user-images.githubusercontent.com/26588048/74108124-ff38e700-4b44-11ea-8ef1-57bbd9969be3.gif)
+
+Delete Order:
+![DELETE_ORDER](https://user-images.githubusercontent.com/26588048/74108130-0bbd3f80-4b45-11ea-86a0-07fd99460220.gif)
+
+Modifying/Executing order:
+![MODIFY_ORDER](https://user-images.githubusercontent.com/26588048/74110465-dae80500-4b5a-11ea-81d1-ff1d1036ff1b.gif)
